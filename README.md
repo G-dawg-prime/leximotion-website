@@ -9,3 +9,5 @@ Publish with GitHub Pages from the main branch, root directory. The enquiry form
 Assets are actual Leximotion avatar renders. This page does not claim to be a live translation demo. Do not upload the parent Leximotion project, credentials, voice logs or backend files.
 
 Domain setup can be added after GitHub Pages succeeds. Do not repoint the api or pilot subdomains.
+
+Public domain: https://leximotion.tech/ (GitHub Pages). Rain is the featured avatar; John and Eva remain selectable.
